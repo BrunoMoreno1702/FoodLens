@@ -9,7 +9,7 @@ Esta API é documentada com Swagger e adota design patterns, SOLID e arquitetura
 - Retorno de informações: nome, marca, categoria e ingredientes.
 - Documentação interativa com Swagger.
 
-- ## Tecnologias
+## Tecnologias
 - C# / .NET 8
 - ASP.NET Core Web API
 - HttpClient / Refit (para fazer o consumo da API externa)
